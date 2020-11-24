@@ -1,5 +1,5 @@
 Welcome to the JsonSrcGen wiki!
 
 * Help
-* Roadmap
+* [Roadmap](https://github.com/trampster/JsonSrcGen/wiki/Roadmap)
 
